@@ -100,6 +100,6 @@ While not permanent, these branches are critical to the workflow policy.
 
 3. The release branch is also merged back into development to ensure any bug fixes made during the release phase are saved.
 
-# Further Reading
+# 4. Further Reading
 
 [Atlassian's Git Workflow Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
