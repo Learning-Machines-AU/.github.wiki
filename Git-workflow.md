@@ -1,3 +1,7 @@
+Git branches are pointers to work done at a particular point in time, so they are cheap, and their use is to assist us with managing the progress of development, release, and production. 
+
+This document outlines a structured Git workflow based on the industry-standard Gitflow model. This strategy is designed to ensure strict version control, maintain a stable production environment, and allow for parallel development of features and bug fixes.
+
 # 1. Branch Hierarchy and Definitions
 
 This policy defines strict roles for the three primary branches.
@@ -95,3 +99,7 @@ While not permanent, these branches are critical to the workflow policy.
 2. The merge commit on main is tagged with the version number.
 
 3. The release branch is also merged back into development to ensure any bug fixes made during the release phase are saved.
+
+# Further Reading
+
+[Atlassian's Git Workflow Tutorial(https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
