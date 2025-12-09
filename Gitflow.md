@@ -56,7 +56,7 @@ While not permanent, these branches are critical to the workflow policy.
 
 **Policy**: Features should be small and focused. Long-lived feature branches are discouraged to prevent "merge hell."
 
-# hotfix/* Branches:
+## hotfix/* Branches:
 
 **Source**: Must branch off main. (This is the only branch that originates from main).
 
