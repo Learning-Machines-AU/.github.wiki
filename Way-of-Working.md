@@ -1,4 +1,6 @@
-The way of working at Learning Machines revolves around the events of **Work Planning**, **Daily Updates**, **Retros**, and **Showcases** adopted from Agile Methodology. Applying Occam's Razor, making everything as simple as they can be but not simpler, we adopt only the essentials to make things work. 
+The way of working at Learning Machines revolves around the events of **Work Planning**, **Daily Updates**, **Retros**, and **Showcases** adopted from Agile Methodology. 
+
+Applying Occam's Razor, making everything as simple as they can be but not simpler, we adopt only the essentials to make things work. 
 
 # Events
 
