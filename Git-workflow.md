@@ -102,4 +102,4 @@ While not permanent, these branches are critical to the workflow policy.
 
 # Further Reading
 
-[Atlassian's Git Workflow Tutorial(https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+[Atlassian's Git Workflow Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
